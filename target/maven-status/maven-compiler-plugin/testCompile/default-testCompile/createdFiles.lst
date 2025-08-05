@@ -1,0 +1,6 @@
+tests\RegistroTest.class
+utils\ScreenshotUtil.class
+tests\LoginDataDrivenTest.class
+tests\LoginTest.class
+utils\BaseTest.class
+utils\DataProviderUtil.class
