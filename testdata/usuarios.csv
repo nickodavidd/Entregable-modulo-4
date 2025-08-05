@@ -1,0 +1,7 @@
+email,password,confirmPassword
+usuario1@test.com,Pass1234,Pass1234
+usuario2@test.com,Pass1234,pass1234
+usuario3@test.com,clave123,clave123
+usuario4@test.com,clave123,
+usuario5@test.com,,clave123
+usuario6@test.com,Pass5678,Pass5678
